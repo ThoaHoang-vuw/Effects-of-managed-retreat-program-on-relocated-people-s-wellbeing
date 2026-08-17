@@ -1,0 +1,147 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library OUTPUT uses 1 concatenated paths.
+NOTE: Library INPUT uses 1 concatenated paths.
+NOTE: DATA work.intensity_shake
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.intensity_shake (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.mb2018
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.mb2018 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.RR_Mb18_intensity_110812
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote input.RR_Mb18_intensity_110812 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.inten_cante
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote input.inten_cante (11 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.inten_nz
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote input.inten_nz (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.redzone_mb2018
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote input.redzone_mb2018 (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable FID already exists on file OUTPUT.INTENSITY_SHAKE1.
+NOTE: Table output.intensity_shake1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC EXPORT data=output.intensity_shake1 outfile=intensity_shake.xlsx
+
+NOTE: Exported 10 rows to intensity_shake.xlsx.
+NOTE: PROC SQL 
+
+NOTE: Table output.inten_redzone1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table output.inten_cante1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA output.inten_cante3
+
+
+NOTE: Read 11 rows from output.inten_cante1.
+NOTE: Wrote output.inten_cante3 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA output.inten_cante4
+
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+
+NOTE: Read 10 rows from output.inten_cante3.
+NOTE: Wrote output.inten_cante4 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA test1
+
+
+NOTE: Read 10 rows from output.inten_cante4.
+NOTE: Wrote test1 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable intensity already exists on file WORK.TEST3.
+NOTE: Table test3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: DATA inten_nz1
+
+
+NOTE: Read 10 rows from input.inten_nz.
+NOTE: Wrote inten_nz1 (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table output.inten_nz2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA output.inten_nz3
+
+
+NOTE: Read 8 rows from output.inten_nz2.
+NOTE: Wrote output.inten_nz3 (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable mb2018 already exists on file OUTPUT.TEST4.
+WARNING: Variable intensity already exists on file OUTPUT.TEST4.
+NOTE: Table output.test4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+WARNING: Variable mb2018 already exists on file OUTPUT.TEST5.
+WARNING: Variable intensity already exists on file OUTPUT.TEST5.
+NOTE: Table output.test5 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

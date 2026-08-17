@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_intensity_shake_redzone",
+  "source_file": "identify_intensity_shake.sas",
+  "source_blob_sha": "b6d8d3a5b71b8e48aa41b283f9cdf254c3b620fd",
+  "source_commit": "6bfc246bb959f56a18acb1647731c78a02f79518",
+  "notes": "Meshblock-level earthquake shake-intensity / red-zone join pipeline (PROC SQL joins + dedup DATA steps + PROC EXPORT). Two edits were required to run: (1) the first PROC SQL join had a dangling 'and' with nothing after it ('on a.FID=b.FID and ;'), a syntax error in the original file, removed here; (2) the final count step referenced output.inten_cante2, a table never created anywhere in the original (only _1/_3/_4 exist), repointed to inten_cante4, the last table in that chain. The two IDI-project-drive libnames (E:\\IDI_redzone\\output, E:\\IDI_redzone\\input) are redirected to WORK since IDI is restricted government microdata never present in the repo; all rows in this bundle's synthetic meshblock/intensity/redzone tables are fabricated, not real IDI or survey data."
+}
