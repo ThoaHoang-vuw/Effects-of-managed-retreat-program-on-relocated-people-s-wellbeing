@@ -1,0 +1,28 @@
+{
+  "_captured_at": "2026-08-17T18:59:00Z",
+  "_captured_run_id": "r_35597647df8b4b669c8e02747c11f88b",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.intensity_shake (10 rows, 2 columns).",
+    "NOTE: Table output.intensity_shake1 created.",
+    "NOTE: Exported 10 rows to intensity_shake.xlsx.",
+    "NOTE: Table output.inten_redzone1 created.",
+    "NOTE: Table output.test5 created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable FID already exists on file OUTPUT.INTENSITY_SHAKE1.",
+      "Variable intensity already exists on file WORK.TEST3.",
+      "Variable mb2018 already exists on file OUTPUT.TEST4.",
+      "Variable intensity already exists on file OUTPUT.TEST4.",
+      "Variable mb2018 already exists on file OUTPUT.TEST5.",
+      "Variable intensity already exists on file OUTPUT.TEST5."
+    ]
+  }
+}
